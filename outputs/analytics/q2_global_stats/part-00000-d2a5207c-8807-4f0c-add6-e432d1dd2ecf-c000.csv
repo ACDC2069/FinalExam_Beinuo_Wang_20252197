@@ -1,0 +1,4 @@
+sensor_type,mean,min,max,stddev,anomaly_rate_pct
+humidity,44.02,10.03,94.98,21.78,3.46
+temperature,31.61,0.46,59.99,13.21,39.89
+pressure,1010.92,965.65,1054.53,22.45,46.78

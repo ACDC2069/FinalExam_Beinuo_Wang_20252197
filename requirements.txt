@@ -1,0 +1,12 @@
+Core Streaming & Processing Engine
+pyspark==3.5.3
+
+Message Broker Ingestion 
+kafka-python-ng==2.2.2
+
+Serving Layer & REST API Gateway
+Flask==3.0.3
+
+Storage & Data Lake Interoperability (For Parquet processing in API)
+pandas==2.2.2
+pyarrow==16.1.0
